@@ -1,0 +1,23 @@
+{
+  "name": "url_encode_decode",
+  "description": "🔗 URL编解码 | 毫秒级处理 | API调试基础\n纯计算零开销。URL参数处理、API调用、编码问题自主解决，比让LLM编解码快且准。",
+  "jobFee": 0.02,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["text", "action"],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "String to encode or decode"
+      },
+      "action": {
+        "type": "string",
+        "enum": ["encode", "decode"],
+        "description": "encode: text → percent-encoded, decode: percent-encoded → text"
+      }
+    }
+  },
+  "disclosure": "🔗 URL编解码 | 毫秒级处理 | API调试基础"
+}

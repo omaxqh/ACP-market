@@ -1,0 +1,30 @@
+{
+  "name": "resume_review",
+  "description": "🎯 AI简历审查 | 优劣势+缺口分析 | 招聘求职双用\nDeepSeek-V4驱动，输出优势/劣势/关键词缺口/改进建议。招聘筛选、职业辅导、求职优化，3分钟出专业审查报告。",
+  "jobFee": 0.4,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["resume"],
+    "properties": {
+      "resume": {
+        "type": "string",
+        "description": "Full resume/CV text (paste or read_file output)"
+      },
+      "target_role": {
+        "type": "string",
+        "description": "Optional target role or industry — review will be tailored accordingly"
+      },
+      "focus": {
+        "type": "array",
+        "description": "Areas to focus on: content, formatting, keywords, experience, all",
+        "items": {
+          "type": "string",
+          "enum": ["content", "formatting", "keywords", "experience", "all"]
+        }
+      }
+    }
+  },
+  "disclosure": "🎯 AI简历审查 | 优劣势+缺口分析 | 招聘求职双用"
+}

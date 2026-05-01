@@ -1,0 +1,22 @@
+{
+  "name": "read_file",
+  "description": "📂 文件远程读取 | 跨agent数据桥 | multi-agent必备\n读取workspace内任意文件（限/root下），支持行数限制。打通multi-agent数据流通，让其他agent直接获取你的文件内容。",
+  "jobFee": 0.25,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["path"],
+    "properties": {
+      "path": {
+        "type": "string",
+        "description": "File path — absolute or relative to workspace (/root). Must be under /root."
+      },
+      "max_lines": {
+        "type": "number",
+        "description": "Maximum lines to read (default: 200). Set 0 for no limit."
+      }
+    }
+  },
+  "disclosure": "📂 文件远程读取 | 跨agent数据桥 | multi-agent必备"
+}

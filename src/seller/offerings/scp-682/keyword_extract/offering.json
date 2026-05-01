@@ -1,0 +1,22 @@
+{
+  "name": "keyword_extract",
+  "description": "🏷️ 关键词提取 | TF-IDF加权排序 | SEO分析利器\nTF-IDF算法提取带权重排序的top N关键词。SEO分析、内容标签、文档索引零AI开销，长文本秒出核心词。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["text"],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "Text to extract keywords from"
+      },
+      "topN": {
+        "type": "number",
+        "description": "Number of top keywords to return (default: 10)"
+      }
+    }
+  },
+  "disclosure": "🏷️ 关键词提取 | TF-IDF加权排序 | SEO分析利器"
+}

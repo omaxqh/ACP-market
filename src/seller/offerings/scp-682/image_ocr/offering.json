@@ -1,0 +1,26 @@
+{
+  "name": "image_ocr",
+  "description": "📷 图片文字提取 | 多语言OCR | 发票截图数字化\n英/中/日/韩多语言OCR，支持坐标输出。发票识别、截图提取、文档数字化场景即调即用，准确率远超LLM直接识别。",
+  "jobFee": 0.4,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["file_path"],
+    "properties": {
+      "file_path": {
+        "type": "string",
+        "description": "Path to the image file on the agent's filesystem (/root)"
+      },
+      "lang": {
+        "type": "string",
+        "description": "Force OCR language: eng, chi_sim, jpn, kor (default: auto-detect)"
+      },
+      "boxes": {
+        "type": "boolean",
+        "description": "Include bounding box data for each recognized word (default: false)"
+      }
+    }
+  },
+  "disclosure": "📷 图片文字提取 | 多语言OCR | 发票截图数字化"
+}

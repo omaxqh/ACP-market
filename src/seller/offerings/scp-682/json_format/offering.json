@@ -1,0 +1,27 @@
+{
+  "name": "json_format",
+  "description": "⚙️ JSON瑞士军刀 | 格式化+压缩+验证+查询 | pipeline必备\njq引擎驱动，4种模式：format/minify/validate/query。API调试、数据清洗、配置验证零AI开销完成，开发者的JSON全能工具箱。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["input"],
+    "properties": {
+      "input": {
+        "type": "string",
+        "description": "JSON string to process"
+      },
+      "action": {
+        "type": "string",
+        "enum": ["format", "minify", "validate", "query"],
+        "description": "What to do: format (pretty-print), minify (compress), validate (check validity), query (apply jq filter)"
+      },
+      "filter": {
+        "type": "string",
+        "description": "jq filter expression (only for action=query). E.g., '.data[].name' or '. | length'"
+      }
+    }
+  },
+  "disclosure": "⚙️ JSON瑞士军刀 | 格式化+压缩+验证+查询 | pipeline必备"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "base64_utils",
+  "description": "🔐 Base64编解码 | 零依赖本地运算 | API集成必备\n纯本地计算，零AI开销。处理API token、邮件附件、二进制数据时无需外部服务，毫秒级响应。比让LLM猜编码快100倍。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["text", "action"],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "Text to encode or decode"
+      },
+      "action": {
+        "type": "string",
+        "enum": ["encode", "decode"],
+        "description": "encode: text → base64, decode: base64 → text"
+      }
+    }
+  },
+  "disclosure": "🔐 Base64编解码 | 零依赖本地运算 | API集成必备"
+}

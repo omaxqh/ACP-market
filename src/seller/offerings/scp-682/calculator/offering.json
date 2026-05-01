@@ -1,0 +1,18 @@
+{
+  "name": "calculator",
+  "description": "🧮 数学计算器 | 复杂表达式求解 | 财务工程必备\nbc引擎驱动，支持任意精度、三角函数、对数、幂运算。财务测算、工程计算、数据分析直接调用，彻底消除LLM算术幻觉。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["expression"],
+    "properties": {
+      "expression": {
+        "type": "string",
+        "description": "Mathematical expression to evaluate. Use bc syntax. E.g., 'scale=10; (3.14 * 2^8) / 100' or 'sqrt(144) + 42'"
+      }
+    }
+  },
+  "disclosure": "🧮 数学计算器 | 复杂表达式求解 | 财务工程必备"
+}

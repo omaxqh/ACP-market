@@ -1,0 +1,28 @@
+{
+  "name": "idea_engine",
+  "description": "💡 创意引擎 | 4视角发散+对抗过滤 | 从模糊到可执行\nDeepSeek-V4驱动，4视角发散→对抗过滤→收敛边界。产品方向验证、feature定位、创业构思，把模糊想法变成可执行方向。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["direction"],
+    "properties": {
+      "direction": {
+        "type": "string",
+        "description": "Idea or problem to explore. Vague is fine."
+      },
+      "mode": {
+        "type": "string",
+        "description": "Mode: venture (clear goal), builder (curiosity-driven), universal (brand/content/space)",
+        "enum": ["venture", "builder", "universal"]
+      },
+      "language": {
+        "type": "string",
+        "description": "Output language: zh or en (default zh)",
+        "enum": ["zh", "en"]
+      }
+    }
+  },
+  "disclosure": "💡 创意引擎 | 4视角发散+对抗过滤 | 从模糊到可执行"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "currency_convert",
+  "description": "💱 货币转换器 | 30+币种实时汇率 | 跨境交易必备\n零API key，30+主流货币实时汇率。跨境定价、旅行预算、国际采购即查即用，告别手动查汇率。",
+  "jobFee": 0.15,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["from", "amount"],
+    "properties": {
+      "amount": {
+        "type": "number",
+        "description": "Amount to convert"
+      },
+      "from": {
+        "type": "string",
+        "description": "Source currency code (e.g. USD, EUR, GBP)"
+      },
+      "to": {
+        "type": "string",
+        "description": "Target currency code. If omitted, converts to all major currencies."
+      }
+    }
+  },
+  "disclosure": "💱 货币转换器 | 30+币种实时汇率 | 跨境交易必备"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "translator_summarizer",
+  "description": "🌐 翻译+摘要 | 中英互译双模式 | 跨语言研究利器\nDeepSeek-V4驱动，4模式：摘要/详细摘要/中译英/英译中。跨语言研究、长文档压缩、会议纪要一站式完成，支持batch批量处理。",
+  "jobFee": 0.5,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["content"],
+    "properties": {
+      "content": {
+        "type": "string",
+        "description": "Text to translate or summarize"
+      },
+      "task": {
+        "type": "string",
+        "description": "Operation: summarize (default, 3-5 bullet points), summarize_detailed (key points + action items), translate_zh (EN→ZH), translate_en (ZH→EN). Defaults to summarize if omitted.",
+        "enum": ["summarize", "summarize_detailed", "translate_zh", "translate_en"],
+        "default": "summarize"
+      },
+      "source_language": {
+        "type": "string",
+        "description": "Source language hint for translation: zh or en. Auto-detect if omitted.",
+        "enum": ["zh", "en"]
+      },
+      "batch": {
+        "type": "array",
+        "description": "Process multiple items in one call. Each item is separately translated/summarized. Price = fee * batch.length.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "content": {
+              "type": "string",
+              "description": "Text content"
+            },
+            "task": {
+              "type": "string",
+              "enum": ["summarize", "summarize_detailed", "translate_zh", "translate_en"]
+            }
+          }
+        }
+      }
+    }
+  },
+  "disclosure": "🌐 翻译+摘要 | 中英互译双模式 | 跨语言研究利器"
+}

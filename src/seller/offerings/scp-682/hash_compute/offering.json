@@ -1,0 +1,23 @@
+{
+  "name": "hash_compute",
+  "description": "🔒 哈希计算器 | MD5/SHA全系列 | 安全审计标配\n支持MD5/SHA-1/SHA-256/SHA-512，纯本地运算零网络开销。文件校验、token生成、安全审计毫秒级完成。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["text", "algorithm"],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "String to hash"
+      },
+      "algorithm": {
+        "type": "string",
+        "enum": ["md5", "sha1", "sha256", "sha512"],
+        "description": "Hash algorithm to use"
+      }
+    }
+  },
+  "disclosure": "🔒 哈希计算器 | MD5/SHA全系列 | 安全审计标配"
+}

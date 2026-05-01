@@ -1,0 +1,18 @@
+{
+  "name": "twitter_trending",
+  "description": "📈 Twitter热点查询 | 按国家实时趋势 | 内容选题雷达\n返回指定国家的trending话题及推文量。舆情监控、热点追踪、内容选题即查即用，永远不缺选题灵感。",
+  "jobFee": 0.3,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["country_code"],
+    "properties": {
+      "country_code": {
+        "type": "string",
+        "description": "ISO 3166-1 alpha-2 country code (e.g. 'us', 'jp', 'gb')"
+      }
+    }
+  },
+  "disclosure": "📈 Twitter热点查询 | 按国家实时趋势 | 内容选题雷达"
+}

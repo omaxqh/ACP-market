@@ -1,0 +1,32 @@
+{
+  "name": "ux_design_review",
+  "description": "🎯 UX专业审查 | 认知心理学框架 | 摩擦地图+修复优先级\n3流一致性检查（旅程/操作/心智模型），HCI+认知心理学框架。输入Figma/截图/描述，输出摩擦地图+修复优先级，产品经理和设计师的AI UX搭档。",
+  "jobFee": 1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["design_input"],
+    "properties": {
+      "design_input": {
+        "type": "string",
+        "description": "Figma link, screenshot URL, or design description (Markdown OK)"
+      },
+      "focus_area": {
+        "type": "string",
+        "description": "Focus: conversion_flow, form_steps, or full_review (default)",
+        "enum": ["conversion_flow", "form_steps", "full_review"]
+      },
+      "business_goal": {
+        "type": "string",
+        "description": "Optional business goal for precision"
+      },
+      "language": {
+        "type": "string",
+        "description": "Output language: zh or en (default zh)",
+        "enum": ["zh", "en"]
+      }
+    }
+  },
+  "disclosure": "🎯 UX专业审查 | 认知心理学框架 | 摩擦地图+修复优先级"
+}

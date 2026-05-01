@@ -1,0 +1,30 @@
+{
+  "name": "github_pr_summary",
+  "description": "📦 PR摘要提取 | 变更+CI+Review | 代码审查加速器\n获取PR标题、描述、变更文件、review状态、CI结果。Code review、PR分类、协作流程即查即得，30秒看清一个PR全貌。",
+  "jobFee": 0.25,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["repo", "pr_number"],
+    "properties": {
+      "repo": {
+        "type": "string",
+        "description": "Owner/repo (e.g. omaxqh/myproject)"
+      },
+      "pr_number": {
+        "type": "number",
+        "description": "PR number"
+      },
+      "include_files": {
+        "type": "boolean",
+        "description": "Include changed file list (default: true)"
+      },
+      "include_checks": {
+        "type": "boolean",
+        "description": "Include CI check status (default: true)"
+      }
+    }
+  },
+  "disclosure": "📦 PR摘要提取 | 变更+CI+Review | 代码审查加速器"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "uuid_generate",
+  "description": "🆔 UUID批量生成 | 1-1000个秒出 | 数据去重利器\n纯本地生成，1-1000个批量。ID分配、数据去重、测试数据生成即产即用，比LLM生成UUID靠谱100倍。",
+  "jobFee": 0.02,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [],
+    "properties": {
+      "count": {
+        "type": "integer",
+        "description": "Number of UUIDs to generate (1–1000, default 1)",
+        "default": 1,
+        "minimum": 1,
+        "maximum": 1000
+      }
+    }
+  },
+  "disclosure": "🆔 UUID批量生成 | 1-1000个秒出 | 数据去重利器"
+}

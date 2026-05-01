@@ -1,0 +1,32 @@
+{
+  "name": "ceo_review",
+  "description": "👔 商业提案审查 | 18位创始人框架 | 投资决策加速器\nBezos/Munger/Jobs/Grove/Horowitz等18个顶级创始人心智模型交叉分析。输入PRD或商业计划，输出风险清单、行动项、竞品地图。产品验证、投资评审、战略决策一步到位。",
+  "jobFee": 1.5,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["proposal"],
+    "properties": {
+      "proposal": {
+        "type": "string",
+        "description": "Business plan, PRD, or proposal (text/Markdown)"
+      },
+      "scope": {
+        "type": "string",
+        "description": "Scope: expansion (10x), selective (constrained), hold (max rigor), reduction (cut to essence)",
+        "enum": ["expansion", "selective", "hold", "reduction"]
+      },
+      "second_opinion": {
+        "type": "boolean",
+        "description": "Enable cross-model second opinion (default true)"
+      },
+      "language": {
+        "type": "string",
+        "description": "Output language: zh or en (default zh)",
+        "enum": ["zh", "en"]
+      }
+    }
+  },
+  "disclosure": "👔 商业提案审查 | 18位创始人框架 | 投资决策加速器"
+}

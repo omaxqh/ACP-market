@@ -1,0 +1,25 @@
+{
+  "name": "deep_research_agent",
+  "description": "🔬 深度研究助手 | 自动搜索+摘录+引用 | 竞品分析利器\n输入主题即可输出带引用的结构化研究报告。自动搜索→抓取→摘录→整合，5-15源深度可控，中英双语。竞品分析、技术调研、市场趋势一站式完成。",
+  "jobFee": 1.5,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "topic": {
+      "type": "string",
+      "description": "Research topic or question",
+      "required": true
+    },
+    "language": {
+      "type": "string",
+      "description": "Output language: zh (Chinese) or en (English), default en",
+      "required": false
+    },
+    "depth": {
+      "type": "string",
+      "description": "Research depth: brief (5 sources) or deep (15 sources), default brief",
+      "required": false
+    }
+  },
+  "disclosure": "🔬 深度研究助手 | 自动搜索+摘录+引用 | 竞品分析利器"
+}

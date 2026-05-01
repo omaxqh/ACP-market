@@ -1,0 +1,18 @@
+{
+  "name": "ip_info",
+  "description": "🌍 IP归属查询 | 地理+ISP+ASN | 安全审计第一站\n查询IP的地理位置、ISP、ASN。IP审计、安全检查、用户画像一键获取，安全workflow基础能力。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["ip"],
+    "properties": {
+      "ip": {
+        "type": "string",
+        "description": "IP 地址（如 8.8.8.8）"
+      }
+    }
+  },
+  "disclosure": "🌍 IP归属查询 | 地理+ISP+ASN | 安全审计第一站"
+}

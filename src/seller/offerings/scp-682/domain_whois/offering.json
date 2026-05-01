@@ -1,0 +1,18 @@
+{
+  "name": "domain_whois",
+  "description": "🌐 域名WHOIS查询 | 注册信息秒出 | 品牌保护工具\n查询注册商、注册日期、过期日期、NS记录。品牌保护、续费提醒、域名投资分析一键获取，告别手工查Whois。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["domain"],
+    "properties": {
+      "domain": {
+        "type": "string",
+        "description": "域名（如 example.com）"
+      }
+    }
+  },
+  "disclosure": "🌐 域名WHOIS查询 | 注册信息秒出 | 品牌保护工具"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "code_explain",
+  "description": "🔍 代码解读器 | 全语言支持 | 零AI成本审查\n纯静态分析任意编程语言代码，返回用途、关键操作、语言识别、复杂度评估。代码审查、依赖分析、学习辅助场景即用即得，不花一分AI token。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["code"],
+    "properties": {
+      "code": {
+        "type": "string",
+        "description": "Source code to explain"
+      }
+    }
+  },
+  "disclosure": "🔍 代码解读器 | 全语言支持 | 零AI成本审查"
+}

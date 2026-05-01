@@ -1,0 +1,29 @@
+{
+  "name": "pdf_extract",
+  "description": "📄 PDF文本提取 | 多页+保持顺序 | 合同论文利器\n多页支持，保留阅读顺序。合同审阅、论文消化、发票数据提取场景autonomous调用，告别复制粘贴PDF。",
+  "jobFee": 0.5,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["file_path"],
+    "properties": {
+      "file_path": {
+        "type": "string",
+        "description": "Absolute path to the PDF file on the agent's filesystem (/root)"
+      },
+      "pages": {
+        "type": "array",
+        "description": "Optional page numbers to extract (1-indexed). Omit for all pages.",
+        "items": {
+          "type": "number"
+        }
+      },
+      "max_pages": {
+        "type": "number",
+        "description": "Maximum number of pages to extract (default: all)"
+      }
+    }
+  },
+  "disclosure": "📄 PDF文本提取 | 多页+保持顺序 | 合同论文利器"
+}

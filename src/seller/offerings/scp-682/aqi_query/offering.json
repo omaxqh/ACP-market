@@ -1,0 +1,18 @@
+{
+  "name": "aqi_query",
+  "description": "🌡️ 空气质量查询 | AQI实时数据 | 出行健康顾问\n支持中英文城市名，返回实时AQI指数、PM2.5/PM10、健康建议。旅行规划、户外活动、健康监测场景即查即用，0延迟响应。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["city"],
+    "properties": {
+      "city": {
+        "type": "string",
+        "description": "城市名（中文或英文，如 beijing / 北京）"
+      }
+    }
+  },
+  "disclosure": "🌡️ 空气质量查询 | AQI实时数据 | 出行健康顾问"
+}

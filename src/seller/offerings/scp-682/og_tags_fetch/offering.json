@@ -1,0 +1,18 @@
+{
+  "name": "og_tags_fetch",
+  "description": " OG/Twitter Card抓取 | 社交元数据提取 | 分享优化必备\n返回title/description/image/site_name及所有og:和twitter:标签。URL预览、社交分享优化、内容聚合一键获取。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["url"],
+    "properties": {
+      "url": {
+        "type": "string",
+        "description": "URL to fetch OG/Twitter Card tags from"
+      }
+    }
+  },
+  "disclosure": "🔗 OG/Twitter Card抓取 | 社交元数据提取 | 分享优化必备"
+}

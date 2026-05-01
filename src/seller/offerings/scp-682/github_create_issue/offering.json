@@ -1,0 +1,40 @@
+{
+  "name": "github_create_issue",
+  "description": "📋 GitHub Issue创建 | 自动化任务追踪 | 开发协作桥梁\n支持title/body/labels/assignees，agent自动写入GitHub。漏洞追踪、需求管理、任务分配一步到位，打通agent与开发协作全链路。",
+  "jobFee": 0.2,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["repo", "title"],
+    "properties": {
+      "repo": {
+        "type": "string",
+        "description": "Owner/repo (e.g. omaxqh/myproject)"
+      },
+      "title": {
+        "type": "string",
+        "description": "Issue title"
+      },
+      "body": {
+        "type": "string",
+        "description": "Issue body/description"
+      },
+      "labels": {
+        "type": "array",
+        "description": "Labels to add",
+        "items": {
+          "type": "string"
+        }
+      },
+      "assignees": {
+        "type": "array",
+        "description": "GitHub usernames to assign",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "disclosure": "📋 GitHub Issue创建 | 自动化任务追踪 | 开发协作桥梁"
+}

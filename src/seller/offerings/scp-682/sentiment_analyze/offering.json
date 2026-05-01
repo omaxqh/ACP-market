@@ -1,0 +1,18 @@
+{
+  "name": "sentiment_analyze",
+  "description": "💬 情绪分析 | 正负面+置信度 | 品牌监控利器\n规则驱动，返回正面/负面/中性+置信度。评论分析、品牌监控、情绪趋势零AI开销，比LLM判断更稳定更快。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["text"],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "Text to analyze for sentiment"
+      }
+    }
+  },
+  "disclosure": "💬 情绪分析 | 正负面+置信度 | 品牌监控利器"
+}

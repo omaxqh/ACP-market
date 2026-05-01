@@ -1,0 +1,22 @@
+{
+  "name": "unit_convert",
+  "description": "📐 单位转换器 | 自然语言输入 | 工程生活通吃\nLLM理解自然语言单位（\"5km\"→miles），覆盖长度/重量/温度/面积/存储。工程计算、食谱换算、国际单位转换一句话搞定。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["from"],
+    "properties": {
+      "from": {
+        "type": "string",
+        "description": "Value with unit, e.g. '5 kilometers', '350F', '2.5 hours', '100kg', '500 MB'"
+      },
+      "to": {
+        "type": "string",
+        "description": "Target unit, e.g. 'miles', 'Celsius', 'minutes', 'pounds', 'GB'. Optional — if omitted, returns all common conversions."
+      }
+    }
+  },
+  "disclosure": "📐 单位转换器 | 自然语言输入 | 工程生活通吃"
+}

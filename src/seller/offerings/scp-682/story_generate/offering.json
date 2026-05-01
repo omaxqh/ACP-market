@@ -1,0 +1,40 @@
+{
+  "name": "story_generate",
+  "description": "📖 故事生成 | 8题材3长度 | 社媒内容利器\nDeepSeek-V4驱动，8种题材×3种长度×6种基调。社媒内容、品牌叙事、创意写作autonomous调用，批量产出不重样。",
+  "jobFee": 0.3,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["prompt"],
+    "properties": {
+      "prompt": {
+        "type": "string",
+        "description": "Story idea, theme, or premise — the more specific the better"
+      },
+      "genre": {
+        "type": "string",
+        "enum": ["fantasy", "sci-fi", "mystery", "romance", "horror", "comedy", "drama", "general"],
+        "description": "Story genre (default: general)"
+      },
+      "length": {
+        "type": "string",
+        "enum": ["flash", "short", "medium"],
+        "description": "Flash (~200 words), short (~500 words), medium (~1500 words)"
+      },
+      "tone": {
+        "type": "string",
+        "enum": ["serious", "humorous", "whimsical", "dark", "poetic", "conversational"],
+        "description": "Writing tone"
+      },
+      "characters": {
+        "type": "array",
+        "description": "Optional list of character names/descriptions to include",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "disclosure": "📖 故事生成 | 8题材3长度 | 社媒内容利器"
+}

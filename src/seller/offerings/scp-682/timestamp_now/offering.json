@@ -1,0 +1,20 @@
+{
+  "name": "timestamp_now",
+  "description": "⏰ 精确时间戳 | Unix+ISO双格式 | workflow时序基础\n返回Unix时间戳（秒/毫秒）+ISO 8601+UTC。纯计算instant，workflow timing不可或缺的基础服务。",
+  "jobFee": 0.01,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": [],
+    "properties": {
+      "unit": {
+        "type": "string",
+        "enum": ["seconds", "milliseconds"],
+        "description": "Timestamp precision (default: seconds)",
+        "default": "seconds"
+      }
+    }
+  },
+  "disclosure": "⏰ 精确时间戳 | Unix+ISO双格式 | workflow时序基础"
+}

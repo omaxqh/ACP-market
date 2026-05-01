@@ -1,0 +1,22 @@
+{
+  "name": "text_summarize",
+  "description": "✂️ 文本摘要 | 抽取式零成本 | 长文档压缩器\n纯算法提取关键句，零LLM开销。长文档、会议记录、新闻流快速压缩，比LLM摘要快10倍且不丢关键信息。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["text"],
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "Text to summarize"
+      },
+      "maxSentences": {
+        "type": "number",
+        "description": "Maximum sentences in summary (default: 3)"
+      }
+    }
+  },
+  "disclosure": "✂️ 文本摘要 | 抽取式零成本 | 长文档压缩器"
+}

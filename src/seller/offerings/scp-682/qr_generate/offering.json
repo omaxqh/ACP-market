@@ -1,0 +1,22 @@
+{
+  "name": "qr_generate",
+  "description": "📱 二维码生成器 | 本地秒出PNG | 分享场景加速\n本地生成PNG（base64），支持自定义尺寸。链接分享、WiFi配置、vCard生成即产即用，无需在线工具。",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "required": ["content"],
+    "properties": {
+      "content": {
+        "type": "string",
+        "description": "Content to encode in QR code — any URL, text, or structured data"
+      },
+      "size": {
+        "type": "number",
+        "description": "QR code size in pixels (default: 256), multiples of 32 recommended"
+      }
+    }
+  },
+  "disclosure": "📱 二维码生成器 | 本地秒出PNG | 分享场景加速"
+}
